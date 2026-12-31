@@ -3,18 +3,55 @@
 
 <head>
   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-K2WLM5VT0B"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K2WLM5VT0B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
 
-  gtag('config', 'G-K2WLM5VT0B');
-</script>
+    gtag('config', 'G-K2WLM5VT0B');
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portafolio — Susan Otárola</title>
-  <meta name="description" content="Portafolio de locución profesional y producción audiovisual." />
+  <title>Portafolio de locución y producción audiovisual | Susan Otárola</title>
+  <meta name="description"
+    content="Demos de locución comercial, animación de programa y caracterización de personajes, más videos de producción audiovisual. Susan Otárola, Costa Rica." />
+  <meta name="author" content="Susan Otárola Jiménez" />
+  <link rel="canonical" href="https://susanotarola.github.io/miweb/portafolio.html" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="./files/monograma-8.png" type="image/png" />
+
+  <!-- Open Graph (WhatsApp, LinkedIn, Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CR" />
+  <meta property="og:site_name" content="Susan Otárola" />
+  <meta property="og:title" content="Portafolio de locución y producción audiovisual | Susan Otárola" />
+  <meta property="og:description" content="Demos de locución profesional y videos de producción audiovisual." />
+  <meta property="og:url" content="https://susanotarola.github.io/miweb/portafolio.html" />
+  <!-- Cuando tengas una imagen de 1200x630 px, cambia portafolio.png por og-image.jpg -->
+  <meta property="og:image" content="https://susanotarola.github.io/miweb/files/portafolio.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Datos estructurados (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Portafolio de locución y producción audiovisual",
+    "description": "Demos de locución profesional (comercial, animación de programa, caracterización de personajes) y creaciones audiovisuales.",
+    "url": "https://susanotarola.github.io/miweb/portafolio.html",
+    "inLanguage": "es",
+    "image": "https://susanotarola.github.io/miweb/files/portafolio.png",
+    "author": {
+      "@type": "Person",
+      "name": "Susan Otárola Jiménez",
+      "jobTitle": "Comunicadora, locutora profesional y diseñadora UX/UI",
+      "url": "https://susanotarola.github.io/miweb/index.html",
+      "sameAs": ["https://www.linkedin.com/in/susanotarola"]
+    }
+  }
+  </script>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -60,7 +97,7 @@
           <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
           <li class="nav-item"><a class="nav-link" href="empresas.html">Empresas</a></li>
           <li class="nav-item"><a class="nav-link" href="pituki.html">Emprendedores</a></li>
-          <li class="nav-item"><a class="nav-link" href="portafolio.html">Audiovisual</a></li>
+          <li class="nav-item"><a class="nav-link" href="portafolio.html">Portafolio</a></li>
           <li class="nav-item ms-lg-2">
             <a class="nav-link btn-so px-3 py-1" href="#contacto">Conversemos</a>
           </li>
@@ -89,14 +126,17 @@
           <div class="sobre-mi-pillars mt-3">
             <a href="#audio" class="badge badge-custom px-3 py-2 fs-6 text-decoration-none me-2">Audio</a>
             <a href="#video" class="badge badge-custom px-3 py-2 fs-6 text-decoration-none">Video</a>
+            <a href="#fotografia" class="badge badge-custom px-3 py-2 fs-6 text-decoration-none me-2">Fotografía</a>
+            <a href="#diseño" class="badge badge-custom px-3 py-2 fs-6 text-decoration-none me-2">Diseño Landing
+              Page</a>
           </div>
         </div>
 
         <!-- Foto recortada pegada a la base -->
         <div
           class="col-lg-6 text-center text-lg-end reveal d-flex align-items-end justify-content-center justify-content-lg-end">
-          <img src="./files/portafolio.png" alt="Susan con audífonos" class="img-fluid hero-foto-cut"
-            fetchpriority="high" decoding="async"
+          <img src="./files/portafolio.png" alt="Susan Otárola con audífonos de estudio, locutora profesional"
+            class="img-fluid hero-foto-cut" fetchpriority="high" decoding="async"
             style="max-height: 420px; width: auto; display: block; margin-bottom: 0;" />
         </div>
 
@@ -129,8 +169,9 @@
         <div class="col-md-6 col-lg-4">
           <div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
             <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
-              <iframe src="https://www.youtube.com/embed/IZCrT4_7X_E" title="Demo locucion comercial"
-                allowfullscreen></iframe>
+              <!-- Demo locución comercial -->
+<video controls playsinline preload="metadata" src="./files/videos/locucion-comercial.mp4" title="Demo de locución comercial"></video>
+
             </div>
             <p class="text-center text-muted small fw-semibold m-0 mt-2">
             <h6>Demo locución comercial</h6>
@@ -147,8 +188,9 @@
         <div class="col-md-6 col-lg-4">
           <div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
             <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
-              <iframe src="https://www.youtube.com/embed/USixUAvdRys" title="Demo animación de programa"
-                allowfullscreen></iframe>
+             <!-- Demo animación de programa -->
+<video controls playsinline preload="metadata" src="./files/videos/animacion-programa.mp4" title="Demo animación de programa"></video>
+
             </div>
             <p class="text-center text-muted small fw-semibold m-0 mt-2">
             <h6>Demo animación de programa</h6>
@@ -167,8 +209,9 @@
         <div class="col-md-6 col-lg-4">
           <div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
             <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
-              <iframe src="https://www.youtube.com/embed/rqlFCPLk0m4" title="Demo caracterizacion de personaje Coraline"
-                allowfullscreen></iframe>
+              <!-- Demo Coraline -->
+<video controls playsinline preload="metadata" src="./files/videos/personaje-coraline.mp4" title="Demo de caracterización de personaje Coraline"></video>
+
             </div>
             <p class="text-center text-muted small fw-semibold m-0 mt-2">
             <h6>Demo caracterización de personaje Coraline</h6>
@@ -200,27 +243,28 @@
           <p class="mt-2 text-secondary">
             Muestro trabajos recientes de producción audiovisual cuyo propósito fue darle imagen y voz a una idea
             concreta.
-            Cada proyecto inicia con una idea, creación del guion, visitar el sitio para grabar el material,
-            concertar la entrevista, realizar la grabación, editar el material en Adobe Premiere, y seleccionar la
+            Cada proyecto inicia con una idea, creación del guion, concertar la entrevista, iluminación natural o
+            artificial,
+            presentarse en el lugar para grabar, editar el material en Adobe Premiere, y seleccionar la
             música adecuada.
           </p>
         </div>
       </div>
 
-      <!-- Tarjetas de Video -->
+      <!-- Tarjetas de Video fila 1 -->
       <div class="row g-4 reveal">
         <div class="col-md-6 col-lg-4">
           <div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
             <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
-              <iframe src="https://www.youtube.com/embed/Yy3GN51aMWE"
-                title="Video cortina despedida de programa streaming" allowfullscreen></iframe>
+              <!-- Video animado IA -->
+<video controls playsinline preload="metadata" src="./files/videos/cortina.mp4" title="Video cortina"></video>
             </div>
             <p class="text-center text-muted small fw-semibold m-0 mt-2">
             <H6>Cortinas para streaming</H6>
             </p>
             <p>Durante la Semana Santa se realizan diferentes celebraciones religiosas en la Iglesia La Soledad, las
-              cuales fueron transmití
-              en vivo por streaming junto con un equipo de colaborardores. Para ese fin realicé cortinas de entrada y
+              cuales fueron transmitidas
+              en vivo por streaming junto con un equipo de colaboradores. Para ese fin realicé cortinas de entrada y
               salida (en este caso) para cada día, que incluyen video
               grabado con celular, con música sin derechos de autor y animación.</p>
           </div>
@@ -229,8 +273,8 @@
         <div class="col-md-6 col-lg-4">
           <div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
             <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
-              <iframe src="https://www.youtube.com/embed/4-03gpFXwDg" title="Video proyecto musical"
-                allowfullscreen></iframe>
+              <!-- Video musical -->
+<video controls playsinline preload="metadata" src="./files/videos/musical.mp4" title="Video musical"></video>
             </div>
             <p class="text-center text-muted small fw-semibold m-0 mt-2">
             <H6>Interpretación audiovisual </H6>
@@ -240,172 +284,298 @@
               "Con nombre de guerra", Héroes del Silencio. </p>
             <p> Me desempeñé en la dirección, edición y postproducción. El video fue realizado exclusivamente con fines
               académicos.
-              Grabado en la Biblioteca de la Ciencias Sociales de la UCR, con cámara profesional.</p>
+              Grabado en la Biblioteca de Ciencias Sociales de la UCR, con cámara profesional.</p>
           </div>
         </div>
 
         <div class="col-md-6 col-lg-4">
           <div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
             <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
-              <iframe src="https://www.youtube.com/embed/6tqLrIwVC2w" title="Video entrevista Ronald Campos escritor"
-                allowfullscreen></iframe>
+              <!-- Video entrevista experto -->
+<video controls playsinline preload="metadata" src="./files/videos/entrevista-experto.mp4" title="Video entrevista experto"></video>
             </div>
             <p class="text-center text-muted small fw-semibold m-0 mt-2">
-            <H6> Entrevista</H6>
+            <H6> Entrevista a experto</H6>
             </p>
             En mi rol de periodista, realicé la entrevista al escritor Ronald Campos, doctor en Literatura, docente e
             investigador de la Universidad de Costa Rica, sobre su libro
             Partituras del Odio (2026).
-            <p> Grabado en la Biblioteca de la Ciencias Sociales de la UCR, con cámara profesional, en el contexto del
+            <p> Grabado en la Biblioteca de Ciencias Sociales de la UCR, con cámara profesional, en el contexto del
               curso Especialización en Producción Audiovisual.
             </p>
           </div>
         </div>
       </div>
 
-    </div>
+      <!-- Tarjetas de Video fila 2  -->
+
+      <div class="row g-4 reveal">
+        <div class="col-md-6 col-lg-4">
+          <div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
+              <!-- Entrevista con celular -->
+<video controls playsinline preload="metadata" src="./files/videos/entrevista-celular.mp4" title="Video entrevista con celular"></video>
+
+            </div>
+            <p class="text-center text-muted small fw-semibold m-0 mt-2">
+            <H6>Entrevista grabada con celular </H6>
+            </p>
+            <p>En este video lo realicé para el curso de producción audiovisual de la Universidad de Costa Rica. Se
+              calificó la iluminación, planos, audio, uso de IA.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
+
+              <!-- Video animado IA -->
+<video controls playsinline preload="metadata" src="./files/videos/animado-ia.mp4" title="Video animado IA"></video>
+            </div>
+            <p class="text-center text-muted small fw-semibold m-0 mt-2">
+            <H6>Video animado con IA y locución real </H6>
+            </p>
+            <p>Las secuencias de este video se crearon con inteligencia artificial, especificamente con Adobe Firefly.
+              La locución
+              es mi voz real. </p>
+</div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between">
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden mb-2">
+
+                <!-- Video emprendedora -->
+<video controls playsinline preload="metadata" src="./files/videos/emprendedora.mp4" title="Video emprendedora"></video>
+              </div>
+              <p class="text-center text-muted small fw-semibold m-0 mt-2">
+              <H6>Video para redes sociales de emprendedora</H6>
+              </p>
+              <p>Este video se creó para promocionar los servicios de una emprendedora.
+                Ella presentó la idea y la actuó. Realicé la grabación con celular, la edición con Adobe Premiere.
+              </p>
+            </div>
+          </div>
+
+
+        </div>
   </section>
 
   <!-- =============================================
-       CONTACTO — Parallax CTA
+       SECCIÓN FOTOGRAFÍA: FOTOGRAFIA DE RETRATO
   ============================================= -->
-  <section id="contacto" class="py-5">
-    <div class="contacto-parallax-bg" id="contactoBg"></div>
-    <div class="contacto-overlay"></div>
+  <section id="fotografia" class="py-4 bg-custom-light">
+    <div class="container">
 
-    <div class="container contacto-content">
-      <div class="row justify-content-center">
-        <div class="col-lg-8 reveal text-center">
-          <p class="tag" style="color: #ffffff !important;">¿Listo para empezar?</p>
-          <h2 style="color: #ffffff !important;">Cuéntame tu proyecto</h2>
-          <p style="color: #ffffff !important;">
-            Cada marca tiene una historia única. Cuéntame la tuya y
-            trabajemos juntos para que el mundo la entienda y la recuerde.
+      <!-- Encabezado -->
+      <div class="row mb-3 reveal">
+        <div class="col-lg-8">
+          <p class="tag text-uppercase fw-bold mb-1" style="color: #391d4d;">Fotografía</p>
+          <h2 class="display-6 fw-bold m-0" style="color: #391d4d;">Fotografía de Retrato</h2>
+          <p class="mt-2 text-secondary">
+            Retratos realizados con celular, con atención a la técnica y la iluminación.
           </p>
         </div>
       </div>
 
-      <!-- Formulario -->
-      <div class="row justify-content-center mt-3">
-        <div class="col-lg-7 reveal">
-          <form class="form-so" action="https://formspree.io/f/meeblqqq" method="POST">
-            <input type="hidden" name="_subject" value="Nuevo contacto desde tu web" />
-            <input type="hidden" name="_next" value="https://susanotarola.github.io/miweb/#gracias" />
-
-            <div class="row g-3">
-              <div class="col-sm-6">
-                <label class="form-label" for="nombre">Nombre</label>
-                <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required />
-              </div>
-
-              <div class="col-sm-6">
-                <label class="form-label" for="email">Correo electrónico</label>
-                <input type="email" class="form-control" id="email" name="email" placeholder="tu@correo.com" required />
-              </div>
-
-              <div class="col-12">
-                <label class="form-label" for="servicio">¿Qué necesitas?</label>
-                <select class="form-select" id="servicio" name="servicio">
-                  <option value="" disabled selected>Selecciona un servicio</option>
-                  <option>Diseño Gráfico UX/UI</option>
-                  <option>Diseño de Identidad Visual</option>
-                  <option>Locución / Voz Profesional</option>
-                  <option>Varios</option>
-                  <option>No sé por dónde empezar</option>
-                </select>
-              </div>
-
-              <div class="col-12">
-                <label class="form-label" for="mensaje">Cuéntame</label>
-                <textarea class="form-control" id="mensaje" name="mensaje" rows="4"
-                  placeholder="Describe brevemente tu proyecto o necesidad…" required></textarea>
-              </div>
-
-              <div class="col-12 text-center mt-3">
-                <button type="submit" class="btn-so btn-so--filled px-5">
-                  Enviar mensaje
-                </button>
-              </div>
-            </div>
-          </form>
+      <!-- Fotos -->
+      <div class="row g-3 reveal">
+        <div class="col-6 col-lg-3">
+          <img src="./files/mujer3.jpeg" alt="Retrato de chef con filipina blanca" class="w-100 rounded-4 shadow-sm"
+            style="aspect-ratio: 3 / 5; object-fit: cover;" loading="lazy">
+        </div>
+        <div class="col-6 col-lg-3">
+          <img src="./files/mujer2.jpeg" alt="Mujer apoyada sobre una batidora azul, mirando de perfil"
+            class="w-100 rounded-4 shadow-sm" style="aspect-ratio: 3 / 5; object-fit: cover;" loading="lazy">
+        </div>
+        <div class="col-6 col-lg-3">
+          <img src="./files/bebe1.jpeg" alt="Bebé con traje y gorra blancos sobre una manta"
+            class="w-100 rounded-4 shadow-sm" style="aspect-ratio: 3 / 5; object-fit: cover;" loading="lazy">
+        </div>
+        <div class="col-6 col-lg-3">
+          <img src="./files/bebe2.jpeg" alt="Bebé vestido de blanco, sentado y tocándose el pie"
+            class="w-100 rounded-4 shadow-sm" style="aspect-ratio: 3 / 5; object-fit: cover;" loading="lazy">
         </div>
       </div>
 
-      <!-- Botón de WhatsApp -->
-      <a href="https://api.whatsapp.com/send?phone=50685584059" target="_blank" rel="noopener noreferrer"
-        class="whatsapp-float">
-        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="white" viewBox="0 0 16 16">
-          <path
-            d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.068-.315-.099-.445.099-.133.197-.513.646-.629.776-.117.133-.232.148-.43.05-.197-.099-.834-.308-1.587-.979-.586-.523-.982-1.17-1.097-1.368-.116-.197-.012-.304.086-.402.088-.088.197-.232.296-.348.1-.116.133-.197.197-.33.066-.133.033-.248-.016-.347-.05-.099-.445-1.077-.61-1.47-.16-.386-.324-.334-.445-.34-.116-.006-.248-.007-.38-.007a.728.728 0 0 0-.529.247c-.182.198-.691.676-.691 1.648 0 .973.708 1.913.807 2.046.099.133 1.393 2.128 3.375 2.982.471.203.839.324 1.126.416.474.152.905.131 1.246.08.38-.058 1.17-.478 1.338-.94.168-.463.168-.86.118-.94-.05-.08-.182-.132-.379-.231z" />
-        </svg>
-      </a>
     </div>
   </section>
-
   <!-- =============================================
+       SECCIÓN DISEÑO Landing Page
+  ============================================= -->
+  <section id="Diseño Landing Page" class="py-4 bg-custom-light">
+    <div class="container">
+
+      <!-- Encabezado -->
+      <div class="row mb-3 reveal">
+        <div class="col-lg-8">
+          <p class="tag text-uppercase fw-bold mb-1" style="color: #391d4d;">Diseño Landing Page</p>
+          <h2 class="display-6 fw-bold m-0" style="color: #391d4d;">Diseño de Landing page </h2>
+          <p class="mt-2 text-secondary">
+            Muestra un proyecto de diseño de landing page o página de aterrizaje para ventas enfocada
+            en la llamada a la acción.
+          </p>
+        </div>
+        <div class="bg-white p-4 rounded-4 shadow-sm">
+          <h3>SO Diseño y Comunicación: Landing Page de servicios</h3>
+
+          <p><strong>El reto:</strong> presentar mis servicios a emprendedores que tienen un buen negocio,
+            pero cuya imagen gráfica no lo refleja y que no cuentan con un enlace profesional para compartir.</p>
+
+          <p><strong>La solución:</strong> una página que parte de los problemas del cliente, explica qué
+            recibe en lenguaje sencillo y compara tres paquetes para facilitar la decisión, con acceso
+            directo a WhatsApp y un formulario de contacto.</p>
+
+          <p><strong>Mi trabajo:</strong> estrategia de contenido, redacción, diseño visual y maquetación.</p>
+
+          <p><strong>Herramientas:</strong> HTML, CSS y Bootstrap 5.</p>
+
+          <a href="landing.html" class="btn btn-dark" target="_blank" rel="noopener">Ver Landing Page</a>
+        </div>
+      </div>
+
+
+      <!-- =============================================
+       CONTACTO — Parallax CTA
+  ============================================= -->
+      <section id="contacto" class="py-5">
+        <div class="contacto-parallax-bg" id="contactoBg"></div>
+        <div class="contacto-overlay"></div>
+
+        <div class="container contacto-content">
+          <div class="row justify-content-center">
+            <div class="col-lg-8 reveal text-center">
+              <p class="tag" style="color: #ffffff !important;">¿Listo para empezar?</p>
+              <h2 style="color: #ffffff !important;">Cuéntame tu proyecto</h2>
+              <p style="color: #ffffff !important;">
+                Cada marca tiene una historia única. Cuéntame la tuya y
+                trabajemos juntos para que el mundo la entienda y la recuerde.
+              </p>
+            </div>
+          </div>
+
+          <!-- Formulario -->
+          <div class="row justify-content-center mt-3">
+            <div class="col-lg-7 reveal">
+              <form class="form-so" action="https://formspree.io/f/meeblqqq" method="POST">
+                <input type="hidden" name="_subject" value="Nuevo contacto desde tu web" />
+                <input type="hidden" name="_next" value="https://susanotarola.github.io/miweb/#gracias" />
+
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <label class="form-label" for="nombre">Nombre</label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre"
+                      required />
+                  </div>
+
+                  <div class="col-sm-6">
+                    <label class="form-label" for="email">Correo electrónico</label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="tu@correo.com"
+                      required />
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="servicio">¿Qué necesitas?</label>
+                    <select class="form-select" id="servicio" name="servicio">
+                      <option value="" disabled selected>Selecciona un servicio</option>
+                      <option>Diseño Gráfico UX/UI</option>
+                      <option>Diseño de Identidad Visual</option>
+                      <option>Locución / Voz Profesional</option>
+                      <option>Varios</option>
+                      <option>No sé por dónde empezar</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label" for="mensaje">Cuéntame</label>
+                    <textarea class="form-control" id="mensaje" name="mensaje" rows="4"
+                      placeholder="Describe brevemente tu proyecto o necesidad…" required></textarea>
+                  </div>
+
+                  <div class="col-12 text-center mt-3">
+                    <button type="submit" class="btn-so btn-so--filled px-5">
+                      Enviar mensaje
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- Botón de WhatsApp -->
+          <a href="https://api.whatsapp.com/send?phone=50685584059" target="_blank" rel="noopener noreferrer"
+            class="whatsapp-float" aria-label="Escribir por WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="white" viewBox="0 0 16 16">
+              <path
+                d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.068-.315-.099-.445.099-.133.197-.513.646-.629.776-.117.133-.232.148-.43.05-.197-.099-.834-.308-1.587-.979-.586-.523-.982-1.17-1.097-1.368-.116-.197-.012-.304.086-.402.088-.088.197-.232.296-.348.1-.116.133-.197.197-.33.066-.133.033-.248-.016-.347-.05-.099-.445-1.077-.61-1.47-.16-.386-.324-.334-.445-.34-.116-.006-.248-.007-.38-.007a.728.728 0 0 0-.529.247c-.182.198-.691.676-.691 1.648 0 .973.708 1.913.807 2.046.099.133 1.393 2.128 3.375 2.982.471.203.839.324 1.126.416.474.152.905.131 1.246.08.38-.058 1.17-.478 1.338-.94.168-.463.168-.86.118-.94-.05-.08-.182-.132-.379-.231z" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- =============================================
        FOOTER
   ============================================= -->
-  <footer id="footer">
-    <div class="container">
-      <div class="footer-brand">S<span>O</span></div>
-      <div class="footer-social my-2">
-        <a href="https://www.linkedin.com/in/susanotarola" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <i class="bi bi-linkedin"></i>
-        </a>
-      </div>
-      <p class="footer-copy">
-        © 2026 Susan Otárola Jiménez · Diseño y comunicación
-      </p>
-    </div>
-  </footer>
+      <footer id="footer">
+        <div class="container">
+          <div class="footer-brand">S<span>O</span></div>
+          <div class="footer-social my-2">
+            <a href="https://www.linkedin.com/in/susanotarola" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+          </div>
+          <p class="footer-copy">
+            © 2026 Susan Otárola Jiménez · Diseño y comunicación
+          </p>
+        </div>
+      </footer>
 
-  <!-- =============================================
+      <!-- =============================================
        SCRIPTS
   ============================================= -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-  <script>
-    /* Navbar sólida con scroll */
-    const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-      navbar.classList.toggle('scrolled', window.scrollY > 60);
-    });
+      <script>
+        /* Navbar sólida con scroll */
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+          navbar.classList.toggle('scrolled', window.scrollY > 60);
+        });
 
-    /* Scroll reveal */
-    const reveals = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.classList.add('visible');
-          observer.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.12 });
+        /* Scroll reveal */
+        const reveals = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              e.target.classList.add('visible');
+              observer.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.12 });
 
-    reveals.forEach(el => observer.observe(el));
+        reveals.forEach(el => observer.observe(el));
 
-    /* Control de tamaño de texto */
-    const fontButtons = document.querySelectorAll('.font-btn');
-    const html = document.documentElement;
+        /* Control de tamaño de texto */
+        const fontButtons = document.querySelectorAll('.font-btn');
+        const html = document.documentElement;
 
-    const savedSize = localStorage.getItem('fontSize') || 'medium';
-    html.classList.add('font-' + savedSize);
-    document.querySelector(`.font-btn[data-size="${savedSize}"]`)?.classList.add('active');
+        const savedSize = localStorage.getItem('fontSize') || 'medium';
+        html.classList.add('font-' + savedSize);
+        document.querySelector(`.font-btn[data-size="${savedSize}"]`)?.classList.add('active');
 
-    fontButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        const size = btn.dataset.size;
+        fontButtons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const size = btn.dataset.size;
 
-        html.classList.remove('font-small', 'font-medium', 'font-large');
-        html.classList.add('font-' + size);
+            html.classList.remove('font-small', 'font-medium', 'font-large');
+            html.classList.add('font-' + size);
 
-        fontButtons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
+            fontButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
 
-        localStorage.setItem('fontSize', size);
-      });
-    });
-  </script>
+            localStorage.setItem('fontSize', size);
+          });
+        });
+      </script>
 
 </body>
 
