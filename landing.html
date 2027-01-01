@@ -650,6 +650,9 @@
         animation: none;
       }
     }
+    /* Menos espacio entre Soy Susan y Hablemos de tu proyecto */
+section.sobre { padding-bottom: 1.5rem; }
+section#contacto { padding-top: 2rem; }
   </style>
 </head>
 
@@ -713,21 +716,21 @@
             </video>
           </div>
           <div class="col-lg-7 incluye">
-            <div class="item"><strong class="logo-titulo"><img src="files/FLOR_BLANCA.PNG" alt="">Logo e
+            <div class="item"><strong class="logo-titulo"><img src="files/FLOR_BLANCA.png" alt="">Logo e
                 imagotipo</strong><span>El logo es el nombre de tu marca o producto. El imagotipo es el icono o "dibujo"
                 que acompaña al nombre. Si ya tienes
                 uno que hiciste con IA, podemos utilizarlo. Lo obtendrás en los formatos que necesitas para web, redes o
                 impresión.</span></div>
-            <div class="item"><strong class="logo-titulo"><img src="files/FLOR_BLANCA.PNG" alt="">Paleta de
+            <div class="item"><strong class="logo-titulo"><img src="files/FLOR_BLANCA.png" alt="">Paleta de
                 colores</strong><span>Selección de colores específicos para tu público. Cada color tiene un significado
                 y
                 definirlos profesionaliza tu producto o marca.
               </span></div>
-            <div class="item"><strong class="logo-titulo"><img src="files/FLOR_BLANCA.PNG"
+            <div class="item"><strong class="logo-titulo"><img src="files/FLOR_BLANCA.png"
                   alt="">Tipografías</strong><span>Una combinación clara y fácil de leer permite rápida comprensión del
                 mensaje, retención y proyecta profesionalismo.
                 Recuerda, existen personas con problemas de la vista que también quieren leerte. </span></div>
-            <div class="item"><strong class="logo-titulo"><img src="files/FLOR_BLANCA.PNG" alt="">Landing
+            <div class="item"><strong class="logo-titulo"><img src="files/FLOR_BLANCA.png" alt="">Landing
                 page</strong><span>Con todo el sistema gráfico que diseñemos, crearemos un archivo moderno y redactado
                 para tu público específico
                 <em>(conocido como html)</em> que puedes enviar por WhatsApp, publicar en tus redes sociales o alojar en
@@ -831,7 +834,6 @@
 
     <section class="sobre panel">
       <div class="container">
-
         <div class="carrusel mb-4" aria-label="Galería de trabajos">
           <div class="pista" data-mover data-lento>
             <div class="grupo">
@@ -849,26 +851,27 @@
                 height="220" loading="lazy">
             </div>
           </div>
+        </div>
+      </div>
 
-          <div class="container px-4">
-            <div class="row g-5 align-items-center">
-              <div class="col-md-8">
-                <h2>Soy Susan</h2>
-                <p>Estudié periodismo con una Maestría en Comunicación y Mercadeo; recientemente me gradué en Diseño
-                  Gráfico y Experiencia de Usuarios (UX), lo que me permite crear
-                  proyectos de comunicación digitales cuyos diseños son accesibles a los diferentes públicos (personas
-                  no
-                  videntes, sordas, personas adultas mayores)
-                  y adaptarlos a los dispositivos móviles modernos.</p>
-                <p>Investigué el origen de mi nombre y descubrí que viene del egipcio; significa “flor de loto”. De ahí
-                  que diseñé esta flor como icono de mi marca personal,
-                  inspirada en la flor que emerge de la oscuridad para renovarse con la luz. Eso es lo que hago con las
-                  marcas: encuentro su esencia y la traduzco en voz e imagen.</p>
-              </div>
-            </div>
+      <div class="container px-4">
+        <div class="row g-5 align-items-center">
+          <div class="col-md-8">
+            <h2>Soy Susan</h2>
+            <p>Estudié periodismo con una Maestría en Comunicación y Mercadeo; recientemente me gradué en Diseño
+              Gráfico y Experiencia de Usuarios (UX), lo que me permite crear
+              proyectos de comunicación digitales cuyos diseños son accesibles a los diferentes públicos (personas
+              no
+              videntes, sordas, personas adultas mayores)
+              y adaptarlos a los dispositivos móviles modernos.</p>
+            <p>Investigué el origen de mi nombre y descubrí que viene del egipcio; significa “flor de loto”. De ahí
+              que diseñé esta flor como icono de mi marca personal,
+              inspirada en la flor que emerge de la oscuridad para renovarse con la luz. Eso es lo que hago con las
+              marcas: encuentro su esencia y la traduzco en voz e imagen.</p>
           </div>
         </div>
       </div>
+
     </section>
 
     <section id="contacto">
@@ -928,7 +931,7 @@
         document.querySelectorAll('[data-mover]').forEach(function (p) {
           var g = p.firstElementChild, c = g.cloneNode(true);
           c.setAttribute('aria-hidden', 'true');
-          c.querySelectorAll('img').forEach(function (i) { i.alt = ''; });
+          c.querySelectorAll('img').forEach(function (i) {i.alt = '';});
           p.appendChild(c);
           p.classList.add(p.hasAttribute('data-lento') ? 'mueve-lento' : 'mueve');
         });
